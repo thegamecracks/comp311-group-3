@@ -1,0 +1,25 @@
+[build-system]
+requires = ["uv-build~=0.10.6"]
+build-backend = "uv_build"
+
+[project]
+name = "comp311-group-3"
+version = "1.0.0"
+description = "An example project for demonstrating pytest."
+readme = "README.md"
+requires-python = ">=3.11"
+# license = ""
+# license-files = ["LICENSE"]
+# authors = [{ name = "" }]
+classifiers = ["Private :: Do Not Upload"]
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest~=9.0"]
+
+# https://docs.astral.sh/uv/reference/settings/
+[tool.uv.build-backend]
+module-name = "statlib"
+
+# [tool.pytest]
+# addopts = ["--import-mode=importlib"]
