@@ -55,15 +55,16 @@ development dependencies. Example usage to run tests:
 
 ```py
 (.venv) / $ pytest
-======================= test session starts ========================
+======================== test session starts ========================
 platform win32 -- Python 3.14.3, pytest-9.0.2, pluggy-1.6.0
 rootdir: C:\Users\home\Documents\GitHub\comp311-group-3
 configfile: pyproject.toml
-collected 1 item
+collected 10 items
 
+tests\test_mean.py .........                                  [ 90%]
 tests\test_statlib.py .                                       [100%]
 
-======================== 1 passed in 0.03s =========================
+======================== 10 passed in 0.04s =========================
 ```
 
 ## Other tips
