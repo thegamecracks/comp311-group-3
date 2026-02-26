@@ -4,7 +4,7 @@ import math
 from typing import Sequence
 
 
-def mean(values: Sequence[float]) -> float:
+def mean(values: Sequence[float], /) -> float:
     """Return the mean of the given sequence of values.
 
     :param values: The values to return the mean of.
@@ -16,7 +16,7 @@ def mean(values: Sequence[float]) -> float:
     return sum(values) / len(values)
 
 
-def pvariance(values: Sequence[float], *, mu: float | None = None) -> float:
+def pvariance(values: Sequence[float], /, *, mu: float | None = None) -> float:
     """Return the population variance of the given sequence of values.
 
     :param values: The population to return the variance of.
@@ -28,7 +28,7 @@ def pvariance(values: Sequence[float], *, mu: float | None = None) -> float:
     return sum((x - mu) ** 2 for x in values) / len(values)
 
 
-def pstdev(values: Sequence[float], *, mu: float | None = None) -> float:
+def pstdev(values: Sequence[float], /, *, mu: float | None = None) -> float:
     """Return the population standard deviation of the given sequence of values.
 
     :param values: The population to return the standard deviation of.
@@ -38,7 +38,7 @@ def pstdev(values: Sequence[float], *, mu: float | None = None) -> float:
     return math.sqrt(pvariance(values, mu=mu))
 
 
-def variance(values: Sequence[float], *, xbar: float | None = None) -> float:
+def variance(values: Sequence[float], /, *, xbar: float | None = None) -> float:
     """Return the sample variance of the given sequence of values.
 
     :param values: The sample to return the variance of.
@@ -50,7 +50,7 @@ def variance(values: Sequence[float], *, xbar: float | None = None) -> float:
     return sum((x - xbar) ** 2 for x in values) / (len(values) - 1)
 
 
-def stdev(values: Sequence[float], *, xbar: float | None = None) -> float:
+def stdev(values: Sequence[float], /, *, xbar: float | None = None) -> float:
     """Return the sample standard deviation of the given sequence of values.
 
     :param values: The sample to return the standard deviation of.
