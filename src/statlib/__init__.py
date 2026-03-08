@@ -9,4 +9,5 @@ from .mean import (
 )
 from .zdist import (
     zprob as zprob,
+    zscore as zscore,
 )

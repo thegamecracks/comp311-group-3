@@ -1,6 +1,13 @@
 import math
 
 
+def zscore(x: float, mean: float, stdev: float) -> float:
+    """Return the z-score for an x value in a standard distribution defined
+    by the given mean and standard deviation.
+    """
+    return (x - mean) / stdev
+
+
 def zprob(z: float) -> float:
     """Return the area to the left in a standard normal distribution
     with the given z-score.

@@ -3,6 +3,28 @@ import pytest
 import statlib
 
 
+def test_zscore_mean_zero():
+    """Ensure the zscore is equal to 0 when x matches the mean."""
+    assert statlib.zscore(x=0, mean=0, stdev=1) == 0.0
+    assert statlib.zscore(x=15, mean=15, stdev=5) == 0.0
+    assert statlib.zscore(x=-35, mean=-35, stdev=3.14) == 0.0
+
+
+def test_zscore_standard():
+    """Ensure the zscore is equal to x - mean when stdev is 1,
+    i.e. a standard normal distribution.
+    """
+    assert statlib.zscore(x=1, mean=0, stdev=1) == 1.0
+    assert statlib.zscore(x=10, mean=5, stdev=1) == 10.0 - 5.0
+    assert statlib.zscore(x=15, mean=35, stdev=1) == 15.0 - 35.0
+
+
+def test_zscore_stdev_zero():
+    """Ensure the zscore raises ZeroDivisionError with a stdev of 0."""
+    with pytest.raises(ZeroDivisionError):
+        statlib.zscore(x=0, mean=0, stdev=0)
+
+
 @pytest.mark.parametrize(
     "z,expected",
     [
