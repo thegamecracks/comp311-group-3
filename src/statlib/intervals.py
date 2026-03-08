@@ -1,7 +1,5 @@
 import math
-from typing import Collection
 
-from .mean import mean
 from .zdist import zprob
 
 
