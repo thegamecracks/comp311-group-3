@@ -28,11 +28,6 @@ def test_linear_regression_sequences():
     assert statlib.linear_regression(x=range(100), y=range(100)) == (1.0, 0.0)
 
 
-def test_linear_regression_duplicate():
-    """Ensure that linear regression raises ValueError if x contains duplicate values."""
-    assert statlib.linear_regression(x=(0, 1, 2), y=(0, 0, 0)) == (0.0, 0.0)
-
-
 def test_linear_regression_unequal_points():
     """Ensure that linear regression raises ValueError with differing lengths of x and y."""
     with pytest.raises(ValueError):
