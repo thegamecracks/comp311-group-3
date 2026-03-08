@@ -71,9 +71,9 @@ tests\test_zdist.py ...............                            [100%]
 
 ## Other tips
 
-If you're using an IDE like PyCharm or VSCode with the Python extension, you may
-use it to create and manage the virtual environment for you. At minimum, you should
-configure it to auto-activate your virtual environment when running scripts.
+If you're using an IDE like PyCharm or VSCode with the Python extension,
+your IDE can manage the virtual environment for you, such as auto-activating
+the virtual environment before running tests.
 
 If your dependencies break for any reason, you can delete the `.venv` directory
 and follow the above steps to re-create it.
