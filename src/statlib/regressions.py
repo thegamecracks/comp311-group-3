@@ -8,6 +8,7 @@ def linear_regression(x: Sequence[float], y: Sequence[float]) -> tuple[float, fl
     :param y: The sequence of y values.
     :returns: A tuple in the format (slope, y_intercept).
     :raises ValueError: If zero points are passed, or length of x and y differ.
+    :raises ZeroDivisionError: If all x values are 0.
 
     """
     if len(x) != len(y):

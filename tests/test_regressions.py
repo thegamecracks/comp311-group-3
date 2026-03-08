@@ -38,3 +38,9 @@ def test_linear_regression_no_points():
     """Ensure that linear regression raises ValueError with no values."""
     with pytest.raises(ValueError):
         statlib.linear_regression(x=[], y=[])
+
+
+def test_linear_regression_zero_divisor():
+    """Ensure that linear regression raises ZeroDivisionError if x is only 0."""
+    with pytest.raises(ZeroDivisionError):
+        statlib.linear_regression(x=(0, 0, 0), y=(1, 2, 3))
