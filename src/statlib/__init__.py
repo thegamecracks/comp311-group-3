@@ -7,3 +7,6 @@ from .mean import (
     stdev as stdev,
     variance as variance,
 )
+from .zdist import (
+    zprob as zprob,
+)
