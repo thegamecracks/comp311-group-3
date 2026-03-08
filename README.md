@@ -21,7 +21,7 @@ A demonstration of how to use [Pytest] for testing Python applications.
 2. Ensure the version of [pip] in the virtual environment is 25.1 or newer:
 
    ```sh
-   (.venv) / $ python -m pip install pip>=25.1
+   (.venv) / $ python -m pip install "pip>=25.1"
    ```
 
 3. Install the project in [editable mode] with development dependencies:
