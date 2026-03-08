@@ -41,8 +41,8 @@ or in another script while your virtual environment is active:
 ```py
 (.venv) / $ python
 >>> import statlib
->>> statlib.some_function(x, y, z)
-...
+>>> statlib.mean([1, 2, 3])
+2.0
 ```
 
 ## Development
