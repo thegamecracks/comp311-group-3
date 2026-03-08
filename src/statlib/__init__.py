@@ -7,6 +7,9 @@ from .mean import (
     stdev as stdev,
     variance as variance,
 )
+from .regressions import (
+    linear_regression as linear_regression,
+)
 from .zdist import (
     zprob as zprob,
     zscore as zscore,
