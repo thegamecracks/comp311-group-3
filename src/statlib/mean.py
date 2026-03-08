@@ -6,6 +6,7 @@ def mean(values: Collection[float], /) -> float:
     """Return the mean of the given collection of values.
 
     :param values: The values to return the mean of.
+    :raises ValueError: If zero elements are provided.
 
     """
     if not values:
@@ -19,6 +20,7 @@ def pvariance(values: Collection[float], /, *, mu: float | None = None) -> float
 
     :param values: The population to return the variance of.
     :param mu: The population mean, if known.
+    :raises ValueError: If zero elements are provided.
 
     """
     if mu is None:
@@ -31,6 +33,7 @@ def pstdev(values: Collection[float], /, *, mu: float | None = None) -> float:
 
     :param values: The population to return the standard deviation of.
     :param mu: The population mean, if known.
+    :raises ValueError: If zero elements are provided.
 
     """
     return math.sqrt(pvariance(values, mu=mu))
@@ -41,6 +44,7 @@ def variance(values: Collection[float], /, *, xbar: float | None = None) -> floa
 
     :param values: The sample to return the variance of.
     :param xbar: The sample mean, if known.
+    :raises ValueError: If zero elements are provided.
 
     """
     if xbar is None:
@@ -53,6 +57,7 @@ def stdev(values: Collection[float], /, *, xbar: float | None = None) -> float:
 
     :param values: The sample to return the standard deviation of.
     :param xbar: The sample mean, if known.
+    :raises ValueError: If zero elements are provided.
 
     """
     return math.sqrt(variance(values, xbar=xbar))
