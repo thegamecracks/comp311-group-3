@@ -1,5 +1,8 @@
 """A package providing various statistical analysis functions."""
 
+from .intervals import (
+    mean_confidence_interval as mean_confidence_interval,
+)
 from .mean import (
     mean as mean,
     pstdev as pstdev,
