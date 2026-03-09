@@ -35,14 +35,28 @@ A demonstration of how to use [Pytest] for testing Python applications.
 
 ## Usage
 
-You can now use the statlib package functions in an interactive interpreter
-or in another script while your virtual environment is active:
+While your virtual environment is active, you can use statlib in an
+interactive interpreter or a script:
 
 ```py
 (.venv) / $ python
 >>> import statlib
->>> statlib.mean([1, 2, 3])
-2.0
+>>> values = [1, 1, 2, 3, 6, 7, 7, 8, 11, 14]
+>>> statlib.mean(values)
+6.0
+>>> statlib.stdev(values)
+4.346134936801766
+>>> statlib.linear_regression(x=[0, 1, 2, 3], y=[5, 2, -1, -4])
+(-3.0, 5.0)
+>>> statlib.zprob(-1.65)
+0.0494714680336481
+>>> statlib.mean_confidence_interval(
+...     xbar=statlib.mean(values),
+...     n=len(values),
+...     pop_stdev=4.0,
+...     confidence=0.95,
+... )
+(3.5207743144279906, 8.47922568557201)
 ```
 
 There is also a simple command-line interface to generate a z-table:
