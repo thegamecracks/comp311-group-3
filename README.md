@@ -59,14 +59,15 @@ development dependencies. Example usage to run tests:
 platform win32 -- Python 3.14.3, pytest-9.0.2, pluggy-1.6.0
 rootdir: C:\Users\home\Documents\GitHub\comp311-group-3
 configfile: pyproject.toml
-collected 35 items
+collected 40 items
 
-tests\test_intervals.py ....                                   [ 11%]
-tests\test_mean.py .........                                   [ 37%]
-tests\test_regressions.py .......                              [ 57%]
-tests\test_zdist.py ...............                            [100%]
+tests\test_intervals.py ....                                   [ 10%]
+tests\test_mean.py .........                                   [ 32%]
+tests\test_regressions.py .......                              [ 50%]
+tests\test_zdist.py ...............                            [ 87%]
+tests\test_ztable.py .....                                     [100%]
 
-======================== 35 passed in 0.04s =========================
+======================== 40 passed in 0.25s =========================
 ```
 
 ## Other tips
