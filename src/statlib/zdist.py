@@ -2,7 +2,7 @@ import math
 
 
 def zscore(x: float, mean: float, stdev: float) -> float:
-    """Return the z-score for an x value in a standard distribution defined
+    """Return the z-score for an x value in a normal distribution defined
     by the given mean and standard deviation.
     """
     return (x - mean) / stdev
