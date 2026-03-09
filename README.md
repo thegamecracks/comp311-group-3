@@ -28,6 +28,7 @@ A demonstration of how to use [Pytest] for testing Python applications.
 
    ```sh
    (.venv) / $ pip install --group dev --editable .
+   ```
 
 [virtual environment]: https://docs.python.org/3/library/venv.html
 [pip]: https://pip.pypa.io/en/stable/
