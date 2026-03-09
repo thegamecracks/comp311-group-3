@@ -61,7 +61,11 @@ def create_rich_console() -> Console:
 def print_ztable(console: Console, *, sign: Literal[-1, +1]) -> None:
     from rich.table import Table
 
-    ztable = Table("z", *(f".{i:02d}" for i in range(10)))
+    ztable = Table()
+
+    ztable.add_column("z")
+    for i in range(10):
+        ztable.add_column(f".{i:02d}")
 
     values: dict[str, list[str]] = defaultdict(list)
     for i in range(350):
