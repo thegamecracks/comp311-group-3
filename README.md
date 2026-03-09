@@ -59,7 +59,7 @@ interactive interpreter or a script:
 (3.5207743144279906, 8.47922568557201)
 ```
 
-There is also a simple command-line interface to generate a z-table:
+statlib also provides a simple command-line interface to generate z-tables:
 
 ```sh
 (.venv) / $ python -m statlib.ztable
