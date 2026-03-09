@@ -59,9 +59,10 @@ def create_rich_console() -> Console:
 
 
 def print_ztable(console: Console, *, sign: Literal[-1, +1]) -> None:
+    from rich import box
     from rich.table import Table
 
-    ztable = Table()
+    ztable = Table(box=box.ROUNDED)
 
     ztable.add_column("z")
     for i in range(10):
