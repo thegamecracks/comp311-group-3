@@ -165,4 +165,4 @@ def test_ztable_mode_conflict(capsys: CaptureFixture[str], monkeypatch: MonkeyPa
 
 
 def _create_rich_console() -> Console:
-    return Console(height=80, width=120)
+    return Console(height=80, width=120, safe_box=False)
