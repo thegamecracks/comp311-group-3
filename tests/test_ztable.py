@@ -6,10 +6,8 @@ from pytest import CaptureFixture, MonkeyPatch
 
 from statlib import ztable
 
-try:
-    from rich.console import Console
-except ModuleNotFoundError:
-    pytest.skip("ztable requires rich package", allow_module_level=True)
+pytest.importorskip("rich")
+from rich.console import Console
 
 EXPECTED_NEGATIVE_ZTABLE = """
 ╭──────┬───────┬───────┬───────┬───────┬───────┬───────┬───────┬───────┬───────┬───────╮
