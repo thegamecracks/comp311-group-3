@@ -28,6 +28,15 @@ dev = [
 [tool.uv.build-backend]
 module-name = "statlib"
 
+[tool.coverage.report]
+exclude_also = [
+    "if __name__ == .__main__.:",
+    "if TYPE_CHECKING:",
+]
+
+[tool.coverage.run]
+include = ["src/*"]
+
 # https://docs.pytest.org/en/stable/explanation/goodpractices.html
 # [tool.pytest]
 # addopts = ["--import-mode=importlib"]
