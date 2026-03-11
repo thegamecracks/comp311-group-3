@@ -99,6 +99,22 @@ tests\test_ztable.py .....                                     [100%]
 ======================== 40 passed in 0.25s =========================
 ```
 
+The development depenendencies also include [Coverage.py].
+While not directly related to Pytest, you can use it to produce
+code coverage metrics of the test suite:
+
+```py
+(.venv) / $ coverage run -m pytest
+======================== test session starts ========================
+...
+(.venv) / $ coverage html
+Wrote HTML report to htmlcov/index.html
+```
+
+![](/docs/images/coverage.png)
+
+[Coverage.py]: https://coverage.readthedocs.io/en/7.13.4/
+
 ## Other tips
 
 If you're using an IDE like PyCharm or VSCode with the Python extension,
