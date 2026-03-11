@@ -18,7 +18,11 @@ dependencies = []
 
 # https://packaging.python.org/en/latest/specifications/dependency-groups/
 [dependency-groups]
-dev = ["pytest~=9.0", "rich>=14.3.3"]
+dev = [
+    "coverage~=7.13",
+    "pytest~=9.0",
+    "rich>=14.3.3",
+]
 
 # https://docs.astral.sh/uv/reference/settings/
 [tool.uv.build-backend]
