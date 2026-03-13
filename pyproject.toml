@@ -28,12 +28,14 @@ dev = [
 [tool.uv.build-backend]
 module-name = "statlib"
 
+# https://coverage.readthedocs.io/en/7.13.4/excluding.html
 [tool.coverage.report]
 exclude_also = [
     "if __name__ == .__main__.:",
     "if TYPE_CHECKING:",
 ]
 
+# https://coverage.readthedocs.io/en/7.13.4/source.html
 [tool.coverage.run]
 include = ["src/*"]
 
