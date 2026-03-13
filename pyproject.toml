@@ -40,5 +40,6 @@ exclude_also = [
 include = ["src/*"]
 
 # https://docs.pytest.org/en/stable/explanation/goodpractices.html
-# [tool.pytest]
-# addopts = ["--import-mode=importlib"]
+[tool.pytest]
+addopts = ["--import-mode=importlib"]
+strict = true
