@@ -49,7 +49,7 @@ def main() -> None:
     elif args.mode == "positive":
         print_ztable(console, sign=+1)
     else:
-        raise RuntimeError(f"unexpected mode {args.mode}")
+        raise RuntimeError(f"unexpected mode {args.mode}")  # pragma: no cover
 
 
 def create_rich_console() -> Console:
