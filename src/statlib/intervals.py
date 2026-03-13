@@ -25,8 +25,8 @@ def mean_confidence_interval(
     """
     if not 0 < confidence < 1:
         raise ValueError(f"expected confidence between 0 and 1, got {confidence}")
-    elif pop_stdev == 0:
-        raise ValueError("pop_stdev cannot be 0")
+    elif pop_stdev < 0:
+        raise ValueError("pop_stdev cannot be negative")
 
     alpha = 1 - confidence
     half_alpha = alpha / 2
