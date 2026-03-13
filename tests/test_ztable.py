@@ -95,6 +95,11 @@ EXPECTED_POSITIVE_ZTABLE = """
 """.lstrip()
 
 
+def test_create_rich_console():
+    """Ensure create_rich_console returns a Console object."""
+    assert isinstance(ztable.create_rich_console(), Console)
+
+
 def test_ztable_negative(capsys: CaptureFixture[str], monkeypatch: MonkeyPatch):
     """Ensure the CLI's negative ztable output is correct."""
     monkeypatch.setattr("sys.argv", ["", "--negative"])
