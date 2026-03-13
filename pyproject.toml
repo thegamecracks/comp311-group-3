@@ -1,6 +1,6 @@
 # https://docs.astral.sh/uv/concepts/build-backend/
 [build-system]
-requires = ["uv-build~=0.10.6"]
+requires = ["uv-build~=0.10.9"]
 build-backend = "uv_build"
 
 # https://packaging.python.org/en/latest/guides/writing-pyproject-toml/
