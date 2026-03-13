@@ -88,15 +88,15 @@ development dependencies. Example usage to run tests:
 platform win32 -- Python 3.14.3, pytest-9.0.2, pluggy-1.6.0
 rootdir: C:\Users\home\Documents\GitHub\comp311-group-3
 configfile: pyproject.toml
-collected 40 items
+collected 50 items
 
-tests\test_intervals.py ....                                   [ 10%]
-tests\test_mean.py .........                                   [ 32%]
-tests\test_regressions.py .......                              [ 50%]
-tests\test_zdist.py ...............                            [ 87%]
-tests\test_ztable.py .....                                     [100%]
+tests\test_intervals.py .........                             [ 18%]
+tests\test_mean.py .............                              [ 44%]
+tests\test_regressions.py .......                             [ 58%]
+tests\test_zdist.py ...............                           [ 88%]
+tests\test_ztable.py ......                                   [100%]
 
-======================== 40 passed in 0.25s =========================
+======================== 50 passed in 0.46s ========================
 ```
 
 The development depenendencies also include [Coverage.py].
