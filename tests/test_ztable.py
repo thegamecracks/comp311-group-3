@@ -132,6 +132,7 @@ def test_ztable_positive(capsys: CaptureFixture[str], monkeypatch: MonkeyPatch):
 
 def test_ztable_both(capsys: CaptureFixture[str], monkeypatch: MonkeyPatch):
     """Ensure the CLI's double ztable output is correct."""
+    monkeypatch.setattr("sys.argv", [""])
     monkeypatch.setattr("statlib.ztable.create_rich_console", _create_rich_console)
 
     ztable.main()
@@ -150,6 +151,7 @@ def test_ztable_without_rich(monkeypatch: MonkeyPatch):
     def fake_import():
         raise ModuleNotFoundError
 
+    monkeypatch.setattr("sys.argv", [""])
     monkeypatch.setattr("statlib.ztable.create_rich_console", fake_import)
     with pytest.raises(SystemExit, match="rich"):  # must say rich in message
         ztable.main()
