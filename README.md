@@ -1,5 +1,11 @@
 # comp311-group-3
 
+[![](https://img.shields.io/github/actions/workflow/status/thegamecracks/comp311-group-3/publish.yml?style=flat-square&logo=uv&label=build)](https://docs.astral.sh/uv/)
+[![](https://img.shields.io/github/actions/workflow/status/thegamecracks/comp311-group-3/pytest.yml?style=flat-square&logo=pytest&label=tests)](https://docs.pytest.org/)
+[![](https://img.shields.io/github/actions/workflow/status/thegamecracks/comp311-group-3/pyright-lint.yml?style=flat-square&label=pyright)](https://microsoft.github.io/pyright/#/)
+[![](https://img.shields.io/github/actions/workflow/status/thegamecracks/comp311-group-3/ruff-check.yml?style=flat-square&logo=ruff&label=lints)](https://docs.astral.sh/ruff/)
+[![](https://img.shields.io/github/actions/workflow/status/thegamecracks/comp311-group-3/ruff-format.yml?style=flat-square&logo=ruff&label=style)](https://docs.astral.sh/ruff/)
+
 A demonstration of how to use [Pytest] for testing Python applications.
 
 [Pytest]: https://docs.pytest.org/en/stable/
