@@ -10,9 +10,9 @@ version = "1.0.0"
 description = "An example project for demonstrating pytest."
 readme = "README.md"
 requires-python = ">=3.11"
-# license = ""
-# license-files = ["LICENSE"]
-# authors = [{ name = "" }]
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "thegamecracks" }]
 classifiers = ["Private :: Do Not Upload"]
 dependencies = []
 

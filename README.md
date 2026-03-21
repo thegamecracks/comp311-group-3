@@ -123,3 +123,7 @@ the virtual environment before running tests.
 
 If your dependencies break for any reason, you can delete the `.venv` directory
 and follow the above steps to re-create it.
+
+## License
+
+This project is written under the [MIT](/LICENSE) license.
