@@ -105,7 +105,7 @@ tests\test_ztable.py ......                                   [100%]
 ======================== 50 passed in 0.46s ========================
 ```
 
-The development depenendencies also include [Coverage.py].
+The development dependencies also include [Coverage.py].
 While not directly related to Pytest, you can use it to produce
 code coverage metrics of the test suite:
 
