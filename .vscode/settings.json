@@ -3,5 +3,22 @@
         "tests"
     ],
     "python.testing.unittestEnabled": false,
-    "python.testing.pytestEnabled": true
+    "python.testing.pytestEnabled": true,
+    "cSpell.words": [
+        "addopts",
+        "capsys",
+        "configfile",
+        "htmlcov",
+        "pypa",
+        "pypi",
+        "Pytest",
+        "rootdir",
+        "scatterplot",
+        "statlib",
+        "stdev",
+        "xbar",
+        "zdist",
+        "zprob",
+        "ztable"
+    ]
 }
