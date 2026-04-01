@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import pytest
-
 from pytest import CaptureFixture, MonkeyPatch
 
 from statlib import ztable
